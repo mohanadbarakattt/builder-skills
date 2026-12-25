@@ -1,0 +1,21 @@
+{
+  "name": "builder-skills",
+  "version": "1.0.0",
+  "description": "Small skills and prompts for people who build with AI: test its work, publish safely, and keep your site honest.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/builder-skills",
+  "license": "MIT",
+  "keywords": [
+    "ai-evaluation",
+    "benchmark",
+    "prompts",
+    "open-source",
+    "developer-tools",
+    "claude-skills",
+    "claude-code",
+    "agent-skills"
+  ]
+}

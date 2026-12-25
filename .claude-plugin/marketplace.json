@@ -1,0 +1,14 @@
+{
+  "name": "builder-skills",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "Small skills and prompts for people who build with AI: test its work, publish safely, and keep your site honest.",
+  "plugins": [
+    {
+      "name": "builder-skills",
+      "source": "./",
+      "description": "Small skills and prompts for people who build with AI: test its work, publish safely, and keep your site honest."
+    }
+  ]
+}
